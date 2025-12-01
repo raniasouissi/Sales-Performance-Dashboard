@@ -1,65 +1,59 @@
-# Sales Performance Dashboard – Power BI (2015–2023) 🚀
+# Sales Performance Dashboard – Power BI (2015–2023)
 
 **Dive into the heart of performance with Power BI!**
 
-I had the pleasure of designing an interactive and intelligent report covering sales from 2015 to 2023, combining clarity, design, and interactivity.  
+I had the pleasure of designing an interactive and intelligent report covering sales from 2015 to 2023, combining clarity, modern design, and seamless interactivity.
 
-💡 **This dashboard highlights:**  
-- Intuitive **bookmark navigation**, allowing seamless switching between pages without leaving the report.  
-- **Dynamic title** that updates automatically based on selected filters and views.  
-- Three well-structured pages: **Overview, Products, and Categories**, for a smooth and targeted reading of key metrics.  
+**This dashboard highlights:**
+- Intuitive **bookmark navigation** → switch pages with a single click  
+- **Dynamic title** that updates automatically based on filters and selected page  
+- Three perfectly structured pages for fluid analysis  
 
-This project reflects my ability to build **professional and user-friendly dashboards**, turning raw data into actionable and visually impactful insights.  
-
-📊 **An experience that strengthens my passion for data analysis and the value of information through Power BI.**
+This project showcases my ability to transform raw data into **professional, user-friendly, and visually impactful dashboards**.
 
 ---
-
 ## Dashboard Pages
 
 ### 1️⃣ Overview  
-![Overview ](.vue.png)
-High-level executive view with KPI cards, yearly trend lines for revenue and quantity, and quick access to the rest of the report.
+![Vue d'ensemble](./vue%20d'ensemble.png)  
+Executive summary: KPI cards, revenue & quantity trends over 9 years, global performance at a glance.
 
 ### 2️⃣ Products  
-
-![Products Page](products.png)
+![Produits](./Produits.png)  
 Deep dive into individual products:  
-- Top 5 best-sellers bar chart  
-- Revenue distribution donut  
-- Quantity sold donut  
-- Clear ranking and average values  
-
+- Top 5 best-sellers  
+- Revenue and quantity distribution (donut charts)  
+- Clear ranking and performance comparison  
 
 ### 3️⃣ Categories  
-Category performance at a glance:  
-- Horizontal revenue bars by category  
-- Quantity share donut  
-- Immediate visibility of yearly anomalies (e.g., 2020 spikes)  
-
-![Categories Page](categories.png)
-
----
-
-## Key Features & Highlights
-
-- Dynamic title updates automatically with any filter or page  
-- Smooth bookmark navigation (no need to click report tabs)  
-- Fully cross-filtered visuals and mobile-friendly  
-- Minimalist, corporate-ready design — present confidently anywhere  
-- Insightful analytics for decision-making and performance monitoring  
+![Catégories](./Catégories.png)  
+Category-level analysis:  
+- Revenue by category (horizontal bars)  
+- Quantity share (donut chart)  
+- Instant visibility of key events (e.g., 2020 spikes in Food & Medical Supplies)
 
 ---
+## Key Features
 
+- Dynamic & responsive page title  
+- Bookmark-based navigation (feels like a real app)  
+- Full cross-filtering and drill-down  
+- Mobile-responsive layout  
+- Clean, minimalist, corporate-ready design  
+
+---
 ## Technologies Used
 
-- Power BI Desktop  
-- DAX (dynamic titles & measures)  
-- Power Query  
-- Bookmarks & navigation buttons  
+- Microsoft Power BI Desktop  
+- DAX (dynamic titles, measures, rankings)  
+- Power Query (data modeling & cleaning)  
+- Bookmarks + button navigation  
 
 ---
-
 Made with passion by **Rania Souissi**  
 Data Analyst | BI Developer  
-Connect → [https://www.linkedin.com/in/raniasouissi/](https://www.linkedin.com/in/raniasouissi)
+
+Connect with me → [linkedin.com/in/raniasouissi](https://www.linkedin.com/in/raniasouissi)
+
+Perfect for your portfolio, job applications, or client presentations.  
+Give it a if you like it!
