@@ -18,17 +18,18 @@ This project reflects my ability to build **professional and user-friendly dashb
 ## Dashboard Pages
 
 ### 1️⃣ Overview  
-![Overview ](./vue.png)
+![Overview ](.vue.png)
 High-level executive view with KPI cards, yearly trend lines for revenue and quantity, and quick access to the rest of the report.
 
 ### 2️⃣ Products  
+
+![Products Page](products.png)
 Deep dive into individual products:  
 - Top 5 best-sellers bar chart  
 - Revenue distribution donut  
 - Quantity sold donut  
 - Clear ranking and average values  
 
-![Products Page](./products.png)
 
 ### 3️⃣ Categories  
 Category performance at a glance:  
@@ -36,7 +37,7 @@ Category performance at a glance:
 - Quantity share donut  
 - Immediate visibility of yearly anomalies (e.g., 2020 spikes)  
 
-![Categories Page](./categories.png)
+![Categories Page](categories.png)
 
 ---
 
